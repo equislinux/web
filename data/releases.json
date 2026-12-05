@@ -2,14 +2,14 @@
   "schema": 1,
   "releases": [
     {
-      "version": "2026.11.15",
-      "date": "2026-11-15",
+      "version": "2026.12.05",
+      "date": "2026-12-05",
       "iso": {
-        "name": "x-2026.11.15-x86_64.iso",
-        "url": "https://sourceforge.net/projects/equislinux/files/iso/x-2026.11.15-x86_64.iso/download",
-        "size": 2642444288,
-        "sha256": "b02af9a09d932928f3759f56a0cd52a9a60dcd68557c2d8ff7835cf5dee65703",
-        "sig": "https://sourceforge.net/projects/equislinux/files/iso/x-2026.11.15-x86_64.iso.sig/download",
+        "name": "x-2026.12.05-x86_64.iso",
+        "url": "https://sourceforge.net/projects/equislinux/files/iso/x-2026.12.05-x86_64.iso/download",
+        "size": 2168487936,
+        "sha256": "4f9ffa04a02fc72a2ec29abcb9296d2f24550f4c70c48634d08a2f939929bcd3",
+        "sig": "https://sourceforge.net/projects/equislinux/files/iso/x-2026.12.05-x86_64.iso.sig/download",
         "checksums": "https://sourceforge.net/projects/equislinux/files/iso/SHA256SUMS/download"
       },
       "wsl": {

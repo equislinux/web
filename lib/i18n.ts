@@ -200,6 +200,7 @@ export interface UIStrings {
   footer: {
     tagline: string;
     license: string;
+    legal: string;
   };
 }
 
@@ -560,6 +561,7 @@ export const UI: Record<Lang, UIStrings> = {
     footer: {
       tagline: 'X Linux — minimal, powerful, yours.',
       license: 'GPL-3.0 · Built with Next.js',
+      legal: 'Legal',
     },
   },
   es: {
@@ -919,6 +921,7 @@ export const UI: Record<Lang, UIStrings> = {
     footer: {
       tagline: 'X Linux — minimal, powerful, yours.',
       license: 'GPL-3.0 · Hecho con Next.js',
+      legal: 'Legal',
     },
   },
 };

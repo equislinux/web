@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { GITHUB_ORG } from '@/lib/site';
 import { UI, type Lang } from '@/lib/i18n';
 
@@ -17,6 +18,13 @@ export default function Footer({ lang }: { lang: Lang }) {
           >
             github.com/equislinux
           </a>
+          <span className="mx-2">·</span>
+          <Link
+            href={`/${lang}/legal`}
+            className="transition-colors hover:text-zinc-900 dark:hover:text-zinc-100"
+          >
+            {t.footer.legal}
+          </Link>
           <span className="mx-2">·</span>
           {t.footer.license}
         </p>
